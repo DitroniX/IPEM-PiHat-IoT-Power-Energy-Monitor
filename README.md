@@ -301,7 +301,7 @@ Example Ship Kit
 
 You will need to provide a CT Current Clamp. Ideally a YHDC SCT-013-000.  
 
-A Rogowski Current Transformer maybe used for very high currents or specialist measurements.
+A Rogowski Current Transformer may be used for very high currents or specialist measurements.
 
 ## Code
 
@@ -348,7 +348,7 @@ As we steam ahead to production, just wanted to share some photos of the final p
 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
