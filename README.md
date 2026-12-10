@@ -309,11 +309,9 @@ All test code is OPEN SOURCE and although is is not intended for real world use,
 
 ## **Purchase**
 
+Shop for IPEM PiHat and PiHat Lite boards directly from DitroniX. See the ship kit details above for what comes with the board, and check the eBay store for current listings.
+
 <p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
-
-
-
-Our STEM SDK boards and accessories are available from our online shops on [eBay](https://www.ebay.co.uk/usr/ditronixuk) 
 
 ## Updates:
 
