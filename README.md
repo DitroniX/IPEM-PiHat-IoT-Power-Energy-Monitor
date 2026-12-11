@@ -3,7 +3,7 @@
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki)
+[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/ipem-pihat/)
 [![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/discussions)
 [![Compare DitroniX Mains Power IoT Energy Monitor Options](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png)](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 
@@ -19,7 +19,7 @@ The **IPEM PiHat** and **IPEM PiHat Lite,** are Mains AC Power Energy Monitor bo
 
 ### What is a Power Energy Monitor?
 
-A power energy monitor is a device that safely samples the [AC Voltage, and Current flow](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/What-is-a-Power-Energy-Monitor?), from one, or more, electrical phases, and from this, derives a range of accurate mains power measurements which can then be used for smart metering, or energy monitoring purposes.
+A power energy monitor is a device that safely samples the [AC Voltage, and Current flow](https://ditronix.github.io/projects/ipem-plus/What-is-a-Power-Energy-Monitor.html), from one, or more, electrical phases, and from this, derives a range of accurate mains power measurements which can then be used for smart metering, or energy monitoring purposes.
 
 These individual measurements can then be extrapolated into a range of useful real-time data such as total RMS Power, Active, Re-Active Power, Harmonic Power, Power Factor, Phase Angles, Frequency, etc.
 
@@ -270,7 +270,7 @@ A comparison table is available [Comparison Table](https://github.com/DitroniX/I
     -   Size**  85 mm x 55 mm
 ------------
 
-**In The Box - [Ship Kit](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/IPEM-PiHat-Ship-Kit)**
+**In The Box - [Ship Kit](https://ditronix.github.io/projects/ipem-pihat/IPEM-PiHat-Ship-Kit.html)**
 
 In the Box for IPEM PiHat
 
@@ -318,7 +318,7 @@ Shop for IPEM PiHat and PiHat Lite boards directly from DitroniX. See the ship k
 ## Updates:
 
  - 26-05-03 - More IPEM PiHat Lite boards in production.  Estimated later this month.
- - 26-04-22 - Boards back in Stock.  IPEM PiHat for Single Phase, [two jumpers have been included](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Single-Phase-Configuration) in the April 2026 release of the board.
+ - 26-04-22 - Boards back in Stock.  IPEM PiHat for Single Phase, [two jumpers have been included](https://ditronix.github.io/projects/ipem-pihat/Single-Phase-Configuration.html) in the April 2026 release of the board.
  - 26-04-01 - IPEM PiHat Updated to include Jumpers for Single Phase. New production run in progress.  Stock due mid April.
  - 25-06-15 - [FLiX PiHat](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware) Development Code Firmware Beta released
  - 25-04-24 - 3D Render and STL files released to build a stackable enclosure. [ThingiVerse](https://www.thingiverse.com/thing:7019134)
@@ -355,7 +355,7 @@ As we steam ahead to production, just wanted to share some photos of the final p
 | [Code examples](Code/) for firmware and sketches | [Discussions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/discussions) for questions and feedback |
 | [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Issues](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/issues) for bug reports and fixes |
 | [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
-| [Project wiki](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
+| [Project wiki](https://ditronix.github.io/projects/ipem-pihat/) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
