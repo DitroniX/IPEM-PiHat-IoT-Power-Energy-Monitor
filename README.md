@@ -15,6 +15,8 @@ The **IPEM PiHat** and **IPEM PiHat Lite,** are Mains AC Power Energy Monitor bo
 
 ![IPEM PiHat](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Overview.png)
 
+![IPEM PiHat board](Datasheets%20and%20Information/IPEM%20PiHat.png)
+
 ### What is a Power Energy Monitor?
 
 A power energy monitor is a device that safely samples the [AC Voltage, and Current flow](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/What-is-a-Power-Energy-Monitor?), from one, or more, electrical phases, and from this, derives a range of accurate mains power measurements which can then be used for smart metering, or energy monitoring purposes.
