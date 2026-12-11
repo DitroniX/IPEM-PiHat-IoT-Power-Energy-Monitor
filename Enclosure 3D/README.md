@@ -14,7 +14,7 @@ Example Stacked Render
 
 250415 Initial Release - IPEM_PiHat_Assembly_Fan_Ope+End_screws_Hexnuts v30
 
-250311 Mechanical development and [Alpha release](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Stackable-Enclosure-3D) of enclosure
+250311 Mechanical development and [Alpha release](https://ditronix.github.io/projects/ipem-pihat/Stackable-Enclosure-3D.html) of enclosure
 
 
 ## **Further Information**

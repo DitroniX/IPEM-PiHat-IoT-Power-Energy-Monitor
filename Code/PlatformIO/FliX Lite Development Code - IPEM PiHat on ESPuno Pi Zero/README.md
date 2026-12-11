@@ -40,7 +40,7 @@ A number of software switches are used, throughout. The defaults variables and s
 
 The FLiX firmware core driver is for the [Atmel  ATM90E36](https://www.microchip.com/en-us/product/atm90e36a), which is a High Performance and Accurate Mains Energy Monitoring device, as used on the IPEM Series of IoT Power Energy Monitor SDK boards.
 
-Communications to the ATM90E36 is via SPI.   This firmware allows SPI Chip Select via either GPIO from the ESP32-C6, or software control via the GPIO Expander.  The [IPEM PiHat configuration](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration) being used to control this.
+Communications to the ATM90E36 is via SPI.   This firmware allows SPI Chip Select via either GPIO from the ESP32-C6, or software control via the GPIO Expander.  The [IPEM PiHat configuration](https://ditronix.github.io/projects/ipem-pihat/DIP-Switch-Configuration.html) being used to control this.
 
 **Modules**
 
@@ -48,9 +48,9 @@ The firmware currently incorporates the following 'modules'
 
  - Main
 	 - Hardware
- - [Devices](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Devices)
+ - [Devices](https://ditronix.github.io/projects/ipem-pihat/Devices.html)
 	 - ATM90E36 (Energy Monitoring)
-	 - [PCA9671](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/GPIO-Configuration-%E2%80%90-IPEM-PiHat) (I2C GPIO Expander)
+	 - [PCA9671](https://ditronix.github.io/projects/ipem-pihat/GPIO-Configuration-%E2%80%90-IPEM-PiHat.html) (I2C GPIO Expander)
 	 - OLED (Driver for SSD1306 I2C Display - Default 0.96")
 	 - TMP102 (I2C Temperature Sensor)
 	 - DS3231 (I2C RTC)
@@ -62,7 +62,7 @@ The firmware currently incorporates the following 'modules'
 		 - Domoticz
 
 ### **Compiling and Flashing**
-This code has been developed within the Microsoft VS Code and [Platform IO](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/PlatformIO-Configuration) environment IDE.
+This code has been developed within the Microsoft VS Code and [Platform IO](https://ditronix.github.io/projects/espuno-pi-zero/PlatformIO-Configuration.html) environment IDE.
 
 **Files**
 
@@ -84,7 +84,7 @@ This version of firmware code has the setups for bring-up testing of the board:
 	- IPEM PiHat Lite
 - Connected to an ESPuno Pi Zero ESP32-C6 MCU
 
-- DIP Switches configured as per [Defaults](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration#dip-switch-defaults-for-local)
+- DIP Switches configured as per [Defaults](https://ditronix.github.io/projects/ipem-pihat/DIP-Switch-Configuration.html#dip-switch-defaults-for-local)
 
 - Multi-Voltage Input (ATM_SINGLEVOLTAGE true)
 
@@ -112,7 +112,7 @@ This version of firmware code has the setups for bring-up testing of the board:
 
 This version of firmware has been designed to reduce to a minimum calibration of the ATM90E36.
 
-**[Mains Sense Input](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/AC-Mains-Voltage-Sense-Input)**
+**[Mains Sense Input](https://ditronix.github.io/projects/ipem-pihat/AC-Mains-Voltage-Sense-Input.html)**
 
 A 50Hz or 60Hz sense signal is required in order to synchronise with the signals from the CT Clamps.  This signal is fed into the IPEM boards via a low voltage AC signal (8 to 12V AC RMS), which is typically provided, for safety reasons, via SELV mains transformer.
 
@@ -120,7 +120,7 @@ Most users use a Bell Transformer, such as a GreenBrook DAT01A. or TLC TC TR7. Y
 
 Voltages default calculation settings are based on Single/Three Phase Voltage Inputs from a Greenbrook DAT01A (TC TR7) Transformer, set to 12V AC.
 
-**[Current Clamps](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Current-Clamps)**
+**[Current Clamps](https://ditronix.github.io/projects/ipem-pihat/Current-Clamps.html)**
 
 Current measurements are taken from sensors called Current Clamps.  These can be either Current Transformer (CT), Clamps, and/or Rogowski Current Transformers.
 
@@ -212,10 +212,10 @@ Further information, details and code examples can be found on our wiki pages on
 
 - https://github.com/DitroniX
 - https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor
-- https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki
+- https://ditronix.github.io/projects/ipem-pihat/
 - https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V
-- https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki
-- https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/wiki
+- https://ditronix.github.io/projects/espuno-pi-zero/
+- https://ditronix.github.io/projects/pgez/
 
  
 ### **Acknowledgements**
