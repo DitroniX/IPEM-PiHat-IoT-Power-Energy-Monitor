@@ -3,9 +3,11 @@
 
 Open the individual example folder containing `platformio.ini`. Read that file for the board, dependencies and serial settings. Build with `pio run`, upload with `pio run -t upload`, and open the monitor with `pio device monitor`. Select the correct port if auto-detection fails.
 
-| Folder | Contents |
+### Metering and calibration
+
+| Example or folder | What it provides |
 | --- | --- |
-| [FliX Lite Development Code - IPEM PiHat on ESPuno Pi Zero](FliX%20Lite%20Development%20Code%20-%20IPEM%20PiHat%20on%20ESPuno%20Pi%20Zero/) | PlatformIO project files and examples. |
+| [FliX Lite Development Code - IPEM PiHat on ESPuno Pi Zero](FliX%20Lite%20Development%20Code%20-%20IPEM%20PiHat%20on%20ESPuno%20Pi%20Zero/) | Metering firmware example for this board or chip variant. Follow its own build and calibration notes. |
 <!-- /ditronix-code-index -->
 
 **IPEM PiHat and IPEM PiHat Lite | ATM90E36 IoT Power Energy Monitor SDK**

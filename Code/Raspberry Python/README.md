@@ -3,9 +3,11 @@
 
 Read the selected script and its setup notes before running it. Check the host dependencies, GPIO or bus assignments, and the hardware revision.
 
-| Folder | Contents |
+### Metering and calibration
+
+| Example or folder | What it provides |
 | --- | --- |
-| [testctread](testctread/) | Firmware source and supporting files. |
+| [testctread](testctread/) | Read a current-transformer input and inspect the measured values. |
 <!-- /ditronix-code-index -->
 
 **IPEM PiHat and IPEM PiHat Lite | ATM90E36 IoT Power Energy Monitor SDK**

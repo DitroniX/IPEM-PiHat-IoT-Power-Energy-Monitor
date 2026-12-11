@@ -3,15 +3,22 @@
 
 Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
 
-| Folder | Contents |
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
 | --- | --- |
-| [Home Assistant](Home%20Assistant/) | Home Assistant or ESPHome examples and configuration. |
-| [PCA9671 CS1 Test](PCA9671_CS1_Test/) | Arduino sketches. |
-| [PCA9671 Test](PCA9671_Test/) | Arduino sketches. |
-| [PCA9671 Test Cycle](PCA9671_Test_Cycle/) | Arduino sketches. |
-| [PCA9671 Test GPIO](PCA9671_Test_GPIO/) | Arduino sketches. |
-| [PCA9671 Test Read](PCA9671_Test_Read/) | Arduino sketches. |
-| [PCA9671 Test States](PCA9671_Test_States/) | Arduino sketches. |
+| [PCA9671 CS1 Test](PCA9671_CS1_Test/) | Exercise the PCA9671 with the CS1 example configuration. |
+| [PCA9671 Test](PCA9671_Test/) | Exercise GPIO through the I²C expander. |
+| [PCA9671 Test Cycle](PCA9671_Test_Cycle/) | Cycle GPIO expander outputs and observe the expected states. |
+| [PCA9671 Test GPIO](PCA9671_Test_GPIO/) | Exercise GPIO through the I²C expander. |
+| [PCA9671 Test Read](PCA9671_Test_Read/) | Read and report GPIO expander input states. |
+| [PCA9671 Test States](PCA9671_Test_States/) | Check the reported PCA9671 GPIO states. |
+
+### Integrations and applications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [Home Assistant](Home%20Assistant/) | Home Assistant and ESPHome configuration or component examples for this board. |
 <!-- /ditronix-code-index -->
 
 **IPEM PiHat and IPEM PiHat Lite | ATM90E36 IoT Power Energy Monitor SDK**
