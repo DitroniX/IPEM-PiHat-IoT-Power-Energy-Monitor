@@ -1,3 +1,15 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [Arduino ESP](Arduno%20ESP/) | Arduino sketches (6 entry files). |
+| [PlatformIO](PlatformIO/) | PlatformIO project files and examples. |
+| [Raspberry Pi Python](Raspberry%20Python/) | Firmware source and supporting files. |
+<!-- /ditronix-code-index -->
+
 **IPEM PiHat and IPEM PiHat Lite | ATM90E36 IoT Power Energy Monitor SDK**
 
 ------------
@@ -54,4 +66,3 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 ![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
