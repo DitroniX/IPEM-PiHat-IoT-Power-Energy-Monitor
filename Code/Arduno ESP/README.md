@@ -1,6 +1,13 @@
 <!-- ditronix-code-index -->
 ## Example index
 
+## Reference documents
+
+- [CT clamps](https://ditronix.github.io/projects/ipem-pihat/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://ditronix.github.io/projects/ipem-pihat/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E36A firmware example values](https://ditronix.github.io/projects/ipem-pihat/ATM90E36A-firmware-example-values)
+- [ATM90E36A register reference](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers)
+
 Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
 
 ### Inputs, outputs and I²C peripherals

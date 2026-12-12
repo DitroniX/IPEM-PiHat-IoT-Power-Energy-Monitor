@@ -1,6 +1,13 @@
 <!-- ditronix-code-index -->
 ## Example index
 
+## Reference documents
+
+- [CT clamps](https://ditronix.github.io/projects/ipem-pihat/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://ditronix.github.io/projects/ipem-pihat/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E36A firmware example values](https://ditronix.github.io/projects/ipem-pihat/ATM90E36A-firmware-example-values)
+- [ATM90E36A register reference](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers)
+
 Open the individual example folder containing `platformio.ini`. Read that file for the board, dependencies and serial settings. Build with `pio run`, upload with `pio run -t upload`, and open the monitor with `pio device monitor`. Select the correct port if auto-detection fails.
 
 ### Metering and calibration

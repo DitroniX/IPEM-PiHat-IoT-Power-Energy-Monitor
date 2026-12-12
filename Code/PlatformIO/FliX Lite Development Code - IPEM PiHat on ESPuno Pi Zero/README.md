@@ -1,3 +1,12 @@
+
+
+## Reference documents
+
+- [CT clamps](https://ditronix.github.io/projects/ipem-pihat/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://ditronix.github.io/projects/ipem-pihat/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E36A firmware example values](https://ditronix.github.io/projects/ipem-pihat/ATM90E36A-firmware-example-values)
+- [ATM90E36A register reference](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers)
+
 Dave Williams, DitroniX 2019-2026 (ditronix.net)
 
 **Development Code - WORK-IN-PROGRESS - NOT FINALASED!!!**
