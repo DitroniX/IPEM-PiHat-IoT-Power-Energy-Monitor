@@ -8,7 +8,7 @@
 - [ATM90E36A firmware example values](https://ditronix.github.io/projects/ipem-pihat/ATM90E36A-firmware-example-values)
 - [ATM90E36A register reference](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers)
 
-Open the individual example folder containing `platformio.ini`. Read that file for the board, dependencies and serial settings. Build with `pio run`, upload with `pio run -t upload`, and open the monitor with `pio device monitor`. Select the correct port if auto-detection fails.
+**PlatformIO environment** · `esp32-c6-devkitm-1` (board `esp32-c6-devkitm-1`). Open the example folder containing `platformio.ini`. Build with `pio run -e esp32-c6-devkitm-1`, then add `-t upload` to upload.
 
 ### Metering and calibration
 

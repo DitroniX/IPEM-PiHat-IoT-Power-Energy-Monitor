@@ -8,7 +8,7 @@
 - [ATM90E36A firmware example values](https://ditronix.github.io/projects/ipem-pihat/ATM90E36A-firmware-example-values)
 - [ATM90E36A register reference](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers)
 
-Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
+**Arduino IDE board** · Select the ESP host board connected to the PiHat. Follow the pin mapping in the selected example. Open the example sketch and select the connected port.
 
 ### Inputs, outputs and I²C peripherals
 
