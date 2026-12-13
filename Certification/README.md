@@ -11,6 +11,14 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 - [Microchip REACH Statement](Microchip_REACH_Statement.pdf)
 - [Microchip RoHS Certificate](Microchip_RoHS_Certificate.pdf)
 
+## Product certification
+
+### Safety
+
+Before placing a board or finished product on the market, check the safety requirements for the country or market where it will be sold. If safety assessment or approval is required, include the applicable test reports, declaration of conformity and any required approvals in the product certification records for that board or finished product.
+
+Use radio and module test reports as supporting evidence within their stated scope. Electrical and other product safety requirements must be assessed for the product as supplied. See the [UK radio equipment guidance](https://www.gov.uk/government/publications/radio-equipment-regulations-2017/radio-equipment-regulations-2017-great-britain) and the [EU Radio Equipment Directive, Article 3](https://eur-lex.europa.eu/eli/dir/2014/53/oj).
+
 ## Repository notes
 
 **Certification Documentation - External**
