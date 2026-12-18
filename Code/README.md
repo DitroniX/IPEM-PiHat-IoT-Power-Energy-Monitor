@@ -74,3 +74,13 @@ Code/
 This tree lists the firmware and example areas in this repository.
 <!-- /codex-code-tree -->
 
+
+## Firmware tree
+
+```text
+Code/
+├── Arduno ESP/
+├── PlatformIO/
+├── Raspberry Python/
+```
+
