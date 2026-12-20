@@ -1,0 +1,2390 @@
+{
+  "project": "IPEM PiHat Lite",
+  "revision": "1.2503.103",
+  "source": "IPEM Raspberry Pi PiHat Lite ATM90E36 1.2503.103.sch",
+  "sourceSha256": "c24da8bb1f45fbd7f74430e33285233febad9e549bafaf883eb2387bf35c80c9",
+  "sheets": 1,
+  "diagram": "pihat-lite-Board-Devices-and-Interfaces-1.2503.103-r2.svg",
+  "scope": "Functional diagram: named devices plus explicitly grouped supporting components. Supply symbols and drawing frames have no physical package and are excluded.",
+  "parts": [
+    {
+      "reference": "JP6",
+      "device": "DNP",
+      "package": "1X04",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$68",
+        "N$8",
+        "SCL",
+        "SDA"
+      ]
+    },
+    {
+      "reference": "C17",
+      "device": "100n 100V",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "S1",
+      "device": "TS36CA",
+      "package": "SW4-SMD-7.0X3.5X3.5MM-90D",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "USR_!BTN"
+      ]
+    },
+    {
+      "reference": "R123",
+      "device": "100K",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V3P",
+        "N$95"
+      ]
+    },
+    {
+      "reference": "R122",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V3P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "CF1",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_CF1"
+      ]
+    },
+    {
+      "reference": "CF2",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_CF2"
+      ]
+    },
+    {
+      "reference": "ZX3",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_ZX0"
+      ]
+    },
+    {
+      "reference": "WO",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_WO"
+      ]
+    },
+    {
+      "reference": "J101",
+      "device": "PAD-SJ2W-CLOSED",
+      "package": "SJ2WWC",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND",
+        "N$68"
+      ]
+    },
+    {
+      "reference": "J100",
+      "device": "PAD-SJ2W-CLOSED",
+      "package": "SJ2WWC",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND",
+        "N$8"
+      ]
+    },
+    {
+      "reference": "I1N",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I1N"
+      ]
+    },
+    {
+      "reference": "I1P",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I1P"
+      ]
+    },
+    {
+      "reference": "CT1(A)",
+      "device": "PJ321",
+      "package": "PJ321-3POLE",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT1N",
+        "CT1P"
+      ]
+    },
+    {
+      "reference": "R102",
+      "device": "2R4",
+      "package": "RESC1608X70N",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT1N",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R101",
+      "device": "2R4",
+      "package": "RESC1608X70N",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT1P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C103",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I1P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C104",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I1N",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R108",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I1P",
+        "N$87"
+      ]
+    },
+    {
+      "reference": "R109",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I1N",
+        "N$170"
+      ]
+    },
+    {
+      "reference": "CT2(B)",
+      "device": "PJ321",
+      "package": "PJ321-3POLE",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT2N",
+        "CT2P"
+      ]
+    },
+    {
+      "reference": "R114",
+      "device": "2R4",
+      "package": "RESC1608X70N",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT2N",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R110",
+      "device": "2R4",
+      "package": "RESC1608X70N",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT2P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C110",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I2P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C111",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I2N",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R118",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I2P",
+        "N$93"
+      ]
+    },
+    {
+      "reference": "R120",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I2N",
+        "N$90"
+      ]
+    },
+    {
+      "reference": "CT3(C)",
+      "device": "PJ321",
+      "package": "PJ321-3POLE",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT3N",
+        "CT3P"
+      ]
+    },
+    {
+      "reference": "R128",
+      "device": "2R4",
+      "package": "RESC1608X70N",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT3N",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R126",
+      "device": "2R4",
+      "package": "RESC1608X70N",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT3P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C115",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I3P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C116",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I3N",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R125",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I3P",
+        "N$156"
+      ]
+    },
+    {
+      "reference": "R127",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I3N",
+        "N$154"
+      ]
+    },
+    {
+      "reference": "CT4(N)",
+      "device": "PJ321",
+      "package": "PJ321-3POLE",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT4N",
+        "CT4P"
+      ]
+    },
+    {
+      "reference": "R137",
+      "device": "2R4",
+      "package": "RESC1608X70N",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT4N",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R135",
+      "device": "2R4",
+      "package": "RESC1608X70N",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT4P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C119",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I4P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C120",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I4N",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R131",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I4P",
+        "N$159"
+      ]
+    },
+    {
+      "reference": "R134",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I4N",
+        "N$157"
+      ]
+    },
+    {
+      "reference": "C10",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "VREF"
+      ]
+    },
+    {
+      "reference": "C9",
+      "device": "100n 100V",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "VREF"
+      ]
+    },
+    {
+      "reference": "U2",
+      "device": "ATM90E36A-AU",
+      "package": "QFP50P900X900X120-48N",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Named device card",
+      "nets": [
+        "+3V3",
+        "AGND",
+        "ATM_!CS",
+        "ATM_!RST",
+        "ATM_CF1",
+        "ATM_CF2",
+        "ATM_CF3",
+        "ATM_CF4",
+        "ATM_DMA",
+        "ATM_I1N",
+        "ATM_I1P",
+        "ATM_I2N",
+        "ATM_I2P",
+        "ATM_I3N",
+        "ATM_I3P",
+        "ATM_I4N",
+        "ATM_I4P",
+        "ATM_IRQ0",
+        "ATM_IRQ1",
+        "ATM_PM0",
+        "ATM_PM1",
+        "ATM_V1N",
+        "ATM_V1P",
+        "ATM_V2N",
+        "ATM_V2P",
+        "ATM_V3N",
+        "ATM_V3P",
+        "ATM_WO",
+        "ATM_ZX0",
+        "ATM_ZX1",
+        "ATM_ZX2",
+        "GND",
+        "MISO",
+        "MOSI",
+        "N$124",
+        "N$125",
+        "N$3",
+        "SCLK",
+        "VREF"
+      ]
+    },
+    {
+      "reference": "X1",
+      "device": "16.384MHz",
+      "package": "OSCCC320X250X70N",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Named device card",
+      "nets": [
+        "AGND",
+        "N$124",
+        "N$125"
+      ]
+    },
+    {
+      "reference": "C6",
+      "device": "100n 100V",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C7",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C5",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$3"
+      ]
+    },
+    {
+      "reference": "C8",
+      "device": "100n 100V",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C4",
+      "device": "100n 100V",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_!RST",
+        "GND"
+      ]
+    },
+    {
+      "reference": "JP3",
+      "device": "DNP",
+      "package": "1X02",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$155",
+        "N$158"
+      ]
+    },
+    {
+      "reference": "JP4",
+      "device": "DNP",
+      "package": "1X02",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$164",
+        "N$168"
+      ]
+    },
+    {
+      "reference": "JP5",
+      "device": "DNP",
+      "package": "1X02",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$199",
+        "N$200"
+      ]
+    },
+    {
+      "reference": "JP7",
+      "device": "DNP",
+      "package": "1X02",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$207",
+        "N$208"
+      ]
+    },
+    {
+      "reference": "I2N",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I2N"
+      ]
+    },
+    {
+      "reference": "I2P",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I2P"
+      ]
+    },
+    {
+      "reference": "I3N",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I3N"
+      ]
+    },
+    {
+      "reference": "I3P",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I3P"
+      ]
+    },
+    {
+      "reference": "I4N",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I4N"
+      ]
+    },
+    {
+      "reference": "I4P",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I4P"
+      ]
+    },
+    {
+      "reference": "R111",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V1P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R115",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V2P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R116",
+      "device": "100K",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V2P",
+        "N$96"
+      ]
+    },
+    {
+      "reference": "R112",
+      "device": "100K",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "AC_IN",
+        "ATM_V1P"
+      ]
+    },
+    {
+      "reference": "C106",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V1P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C105",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V1N",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C109",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V2P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C108",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V2N",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C114",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V3P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C113",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V3N",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R14",
+      "device": "DNP",
+      "package": "GND-STAR2",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "AGND",
+        "GND"
+      ]
+    },
+    {
+      "reference": "D5",
+      "device": "Red",
+      "package": "CHIPLED_0603",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$4"
+      ]
+    },
+    {
+      "reference": "D6",
+      "device": "Green",
+      "package": "CHIPLED_0603",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$6"
+      ]
+    },
+    {
+      "reference": "D7",
+      "device": "Blue",
+      "package": "CHIPLED_0603",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$17"
+      ]
+    },
+    {
+      "reference": "D8",
+      "device": "Yellow",
+      "package": "CHIPLED_0603",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$54"
+      ]
+    },
+    {
+      "reference": "CF3",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_CF3"
+      ]
+    },
+    {
+      "reference": "CF4",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_CF4"
+      ]
+    },
+    {
+      "reference": "ZX2",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_ZX1"
+      ]
+    },
+    {
+      "reference": "ZX1",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_ZX2"
+      ]
+    },
+    {
+      "reference": "IRQ2",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_IRQ0"
+      ]
+    },
+    {
+      "reference": "IRQ1",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_IRQ1"
+      ]
+    },
+    {
+      "reference": "VP3",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V1P"
+      ]
+    },
+    {
+      "reference": "VP2",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V2P"
+      ]
+    },
+    {
+      "reference": "VP1",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V3P"
+      ]
+    },
+    {
+      "reference": "RST",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_!RST"
+      ]
+    },
+    {
+      "reference": "SJ100",
+      "device": "PAD-SJ2W",
+      "package": "SJ2W",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "AC_IN",
+        "N$95",
+        "N$96"
+      ]
+    },
+    {
+      "reference": "PCB1",
+      "device": "DNP",
+      "package": "RPI4-HOLES",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "!CE1",
+        "+5V",
+        "GND",
+        "GP18",
+        "GP22",
+        "GP23",
+        "GP27",
+        "MISO",
+        "MOSI",
+        "PCA_!RST",
+        "SCL",
+        "SCLK",
+        "SDA"
+      ]
+    },
+    {
+      "reference": "R113",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V1N",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R117",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V2N",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R124",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_V3N",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C1",
+      "device": "100n 100V",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "USR_!BTN"
+      ]
+    },
+    {
+      "reference": "R13",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "ATM_!RST"
+      ]
+    },
+    {
+      "reference": "R9",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "USR_!BTN"
+      ]
+    },
+    {
+      "reference": "R18",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "SDA"
+      ]
+    },
+    {
+      "reference": "R19",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "SCL"
+      ]
+    },
+    {
+      "reference": "R12",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "ATM_!CS"
+      ]
+    },
+    {
+      "reference": "R22",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "SCLK"
+      ]
+    },
+    {
+      "reference": "R20",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "MOSI"
+      ]
+    },
+    {
+      "reference": "R21",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "MISO"
+      ]
+    },
+    {
+      "reference": "TB1",
+      "device": "DNP",
+      "package": "PIN-TB4",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "AC_IN",
+        "GND",
+        "N$95",
+        "N$96"
+      ]
+    },
+    {
+      "reference": "R5",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_CF1",
+        "N$4"
+      ]
+    },
+    {
+      "reference": "R6",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_CF2",
+        "N$6"
+      ]
+    },
+    {
+      "reference": "R7",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_CF3",
+        "N$17"
+      ]
+    },
+    {
+      "reference": "R8",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_CF4",
+        "N$54"
+      ]
+    },
+    {
+      "reference": "D1",
+      "device": "Red",
+      "package": "CHIPLED_0603",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$1"
+      ]
+    },
+    {
+      "reference": "R2",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "N$1"
+      ]
+    },
+    {
+      "reference": "U4",
+      "device": "PCA9671",
+      "package": "QFN50P400X400X100-25N-HVQFN-PCA9671",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Named device card",
+      "nets": [
+        "+3V3",
+        "ATM_!CS",
+        "ATM_!RST",
+        "ATM_DMA",
+        "ATM_IRQ0",
+        "ATM_IRQ1",
+        "ATM_PM0",
+        "ATM_PM1",
+        "ATM_WO",
+        "GND",
+        "LED_BLU",
+        "LED_GRN",
+        "LED_RED",
+        "P_A0",
+        "P_A1",
+        "P_A2",
+        "PCA_!RST",
+        "SCL",
+        "SDA",
+        "USR_!BTN",
+        "USR_P1",
+        "USR_P2"
+      ]
+    },
+    {
+      "reference": "SW8",
+      "device": "DIP04",
+      "package": "SW-DIP-HSHP04TSGER",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND",
+        "P_A0",
+        "SCL",
+        "SDA"
+      ]
+    },
+    {
+      "reference": "SW5",
+      "device": "DIP04",
+      "package": "SW-DIP-HSHP04TSGER",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND",
+        "P_A1",
+        "SCL",
+        "SDA"
+      ]
+    },
+    {
+      "reference": "SW2",
+      "device": "DIP04",
+      "package": "SW-DIP-HSHP04TSGER",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND",
+        "P_A2",
+        "SCL",
+        "SDA"
+      ]
+    },
+    {
+      "reference": "SW6",
+      "device": "DIP06",
+      "package": "SW-DIP-HSHP06TSGER",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_I2N",
+        "ATM_I2P",
+        "ATM_I4N",
+        "ATM_I4P",
+        "ATM_V2N",
+        "ATM_V2P",
+        "GND"
+      ]
+    },
+    {
+      "reference": "SW3",
+      "device": "DIP04",
+      "package": "SW-DIP-HSHP04TSGER",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "ATM_PM0",
+        "ATM_PM1",
+        "GND",
+        "N$151",
+        "N$152"
+      ]
+    },
+    {
+      "reference": "R11",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "N$152"
+      ]
+    },
+    {
+      "reference": "R10",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "N$151"
+      ]
+    },
+    {
+      "reference": "U101",
+      "device": "NCP167BMX330",
+      "package": "REG_NCP167BMX330TBG",
+      "sheets": [
+        1
+      ],
+      "block": "Supply and power distribution",
+      "coverage": "Named device card",
+      "nets": [
+        "+3V3",
+        "+VBUS",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C122",
+      "device": "100n 100V",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C123",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C124",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+VBUS",
+        "GND"
+      ]
+    },
+    {
+      "reference": "D2",
+      "device": "Blue",
+      "package": "CHIPLED_0603",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$141"
+      ]
+    },
+    {
+      "reference": "D4",
+      "device": "Red",
+      "package": "CHIPLED_0603",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$143"
+      ]
+    },
+    {
+      "reference": "D3",
+      "device": "Green",
+      "package": "CHIPLED_0603",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$153"
+      ]
+    },
+    {
+      "reference": "R3",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "LED_BLU",
+        "N$141"
+      ]
+    },
+    {
+      "reference": "R1",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "LED_RED",
+        "N$143"
+      ]
+    },
+    {
+      "reference": "R4",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "LED_GRN",
+        "N$153"
+      ]
+    },
+    {
+      "reference": "R107",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$155",
+        "RCT1N"
+      ]
+    },
+    {
+      "reference": "R103",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$158",
+        "RCT1P"
+      ]
+    },
+    {
+      "reference": "C102",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "RCT1N"
+      ]
+    },
+    {
+      "reference": "C101",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "RCT1P"
+      ]
+    },
+    {
+      "reference": "R121",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$164",
+        "RCT2N"
+      ]
+    },
+    {
+      "reference": "R119",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$168",
+        "RCT2P"
+      ]
+    },
+    {
+      "reference": "C112",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "RCT2N"
+      ]
+    },
+    {
+      "reference": "C107",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "RCT2P"
+      ]
+    },
+    {
+      "reference": "R133",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$199",
+        "RCT3N"
+      ]
+    },
+    {
+      "reference": "R129",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$200",
+        "RCT3P"
+      ]
+    },
+    {
+      "reference": "C118",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "RCT3N"
+      ]
+    },
+    {
+      "reference": "C117",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "RCT3P"
+      ]
+    },
+    {
+      "reference": "R139",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$207",
+        "RCT4N"
+      ]
+    },
+    {
+      "reference": "R138",
+      "device": "1K0",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$208",
+        "RCT4P"
+      ]
+    },
+    {
+      "reference": "C126",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "RCT4N"
+      ]
+    },
+    {
+      "reference": "C125",
+      "device": "18n",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "RCT4P"
+      ]
+    },
+    {
+      "reference": "C15",
+      "device": "100n 100V",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "SW9",
+      "device": "DIP04",
+      "package": "SW-DIP-HSHP04TSGER",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT4N",
+        "CT4P",
+        "N$157",
+        "N$159",
+        "RCT4N",
+        "RCT4P"
+      ]
+    },
+    {
+      "reference": "SW1",
+      "device": "DIP04",
+      "package": "SW-DIP-HSHP04TSGER",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT1N",
+        "CT1P",
+        "N$170",
+        "N$87",
+        "RCT1N",
+        "RCT1P"
+      ]
+    },
+    {
+      "reference": "SW4",
+      "device": "DIP04",
+      "package": "SW-DIP-HSHP04TSGER",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT2N",
+        "CT2P",
+        "N$90",
+        "N$93",
+        "RCT2N",
+        "RCT2P"
+      ]
+    },
+    {
+      "reference": "SW7",
+      "device": "DIP04",
+      "package": "SW-DIP-HSHP04TSGER",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "CT3N",
+        "CT3P",
+        "N$154",
+        "N$156",
+        "RCT3N",
+        "RCT3P"
+      ]
+    },
+    {
+      "reference": "+5V",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "+3V3",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "+VBUS",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+VBUS"
+      ]
+    },
+    {
+      "reference": "R17",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "PCA_!RST"
+      ]
+    },
+    {
+      "reference": "SJ103",
+      "device": "PAD-SJ1W",
+      "package": "SJ1W",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "USR_P1"
+      ]
+    },
+    {
+      "reference": "SJ101",
+      "device": "PAD-SJ1W",
+      "package": "SJ1W",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "USR_P2"
+      ]
+    },
+    {
+      "reference": "R130",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "USR_P2"
+      ]
+    },
+    {
+      "reference": "R132",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "USR_P1"
+      ]
+    },
+    {
+      "reference": "SW10",
+      "device": "DIP06",
+      "package": "SW-DIP-HSHP06TSGER",
+      "sheets": [
+        1
+      ],
+      "block": "SPI, radio, and storage",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "!CE1",
+        "ATM_!CS",
+        "ATM_!RST",
+        "ATM_DMA",
+        "ATM_IRQ0",
+        "ATM_IRQ1",
+        "ATM_WO",
+        "GND",
+        "GP18",
+        "GP22",
+        "GP23",
+        "GP27"
+      ]
+    },
+    {
+      "reference": "J1",
+      "device": "TYPE C 6P",
+      "package": "USB-DEALON-TYPE-C-6P",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V",
+        "GND",
+        "N$5",
+        "N$7"
+      ]
+    },
+    {
+      "reference": "R15",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$5"
+      ]
+    },
+    {
+      "reference": "R16",
+      "device": "5K1",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$7"
+      ]
+    },
+    {
+      "reference": "F2",
+      "device": "500mA/1A",
+      "package": "RESC1608X70N-FUSE",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V",
+        "+VBUS"
+      ]
+    }
+  ],
+  "excludedDrawingSymbols": [
+    "P+12",
+    "GND19",
+    "GND8",
+    "GND70",
+    "GND2",
+    "GND17",
+    "GND29",
+    "GND30",
+    "GND24",
+    "SUPPLY1",
+    "SUPPLY2",
+    "SUPPLY3",
+    "GND21",
+    "SUPPLY4",
+    "GND31",
+    "GND32",
+    "GND9",
+    "GND34",
+    "GND35",
+    "GND22",
+    "GND11",
+    "ATM90E36-IOT-POWER-ENERGY-MONITOR-BOARD",
+    "P+6",
+    "GND12",
+    "GND4",
+    "GND7",
+    "GND39",
+    "P+17",
+    "P+11",
+    "GND20",
+    "P+5",
+    "GND10",
+    "GND40",
+    "GND41",
+    "GND33",
+    "GND48",
+    "GND50",
+    "GND14",
+    "GND51",
+    "GND52",
+    "GND53",
+    "GND54",
+    "GND55",
+    "GND56",
+    "GND57",
+    "GND58",
+    "P+22",
+    "P+27",
+    "P+28",
+    "P+29",
+    "P+8",
+    "GND28",
+    "GND37",
+    "P+13",
+    "P+14",
+    "P+18",
+    "P+19",
+    "P+21",
+    "GND26",
+    "P+23",
+    "GND16",
+    "P+15",
+    "GND59",
+    "GND60",
+    "GND1",
+    "GND3",
+    "GND5",
+    "P+1"
+  ]
+}

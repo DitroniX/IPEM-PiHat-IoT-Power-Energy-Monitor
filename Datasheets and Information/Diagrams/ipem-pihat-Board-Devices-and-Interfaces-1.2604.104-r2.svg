@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1700" viewBox="0 0 2400 1700" role="img"><title>IPEM PiHat — full board devices and interfaces</title><desc>External Pi-compatible host; no fitted ESP32. PCA9671 also controls meter, relays, and LEDs. Host / external supply → NCP167 → 3.3 V.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="#68778D" stroke-width="2"/></marker></defs><g font-family="Segoe UI,Arial,sans-serif"><rect x="0" y="0" width="2400" height="1700" rx="0" fill="#F4F6FB" stroke="none"/>
+<rect x="55" y="35" width="2290" height="125" rx="20" fill="#241B41" stroke="none"/>
+<text x="90" y="94" font-size="44" font-weight="800" fill="#fff">DitroniX</text>
+<text x="360" y="90" font-size="38" font-weight="700" fill="#fff">IPEM PiHat — full | Devices and interfaces</text>
+<text x="362" y="130" font-size="23" font-weight="400" fill="#D6D0E5">Functional electrical overview · schematic 1.2604.104</text>
+<path d="M850 450H760" stroke="#087F80" stroke-width="4" marker-end="url(#arrow)" fill="none"/>
+<path d="M1550 450H1640" stroke="#2864C4" stroke-width="4" marker-end="url(#arrow)" fill="none"/>
+<path d="M1120 840V865H410V890" stroke="#B34568" stroke-width="4" marker-end="url(#arrow)" fill="none"/>
+<path d="M1210 890V840" stroke="#BC7A16" stroke-width="4" marker-end="url(#arrow)" fill="none"/>
+<path d="M1300 840V865H1990V890" stroke="#8651B5" stroke-width="4" marker-end="url(#arrow)" fill="none"/>
+<rect x="60" y="210" width="700" height="630" rx="18" fill="#F9FBFE" stroke="#087F80"/>
+<rect x="61" y="211" width="698" height="62" rx="17" fill="#087F80" stroke="none"/>
+<rect x="61" y="245" width="698" height="28" rx="0" fill="#087F80" stroke="none"/>
+<text x="82" y="252" font-size="27" font-weight="700" fill="#fff">I²C devices</text>
+<rect x="80" y="301" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U6" data-box="80,301,660,59">
+<text x="94" y="325" font-size="23" font-weight="700" fill="#241B41">24C64BN · U6</text>
+<text x="94" y="352" font-size="19" font-weight="400" fill="#596579">Non-volatile parameter storage</text>
+</g>
+<rect x="80" y="367" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U3" data-box="80,367,660,59">
+<text x="94" y="391" font-size="23" font-weight="700" fill="#241B41">MCP4728 · U3</text>
+<text x="94" y="418" font-size="19" font-weight="400" fill="#596579">Four-channel analogue output DAC</text>
+</g>
+<rect x="80" y="433" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U1" data-box="80,433,660,59">
+<text x="94" y="457" font-size="23" font-weight="700" fill="#241B41">ADS1115 · U1</text>
+<text x="94" y="484" font-size="19" font-weight="400" fill="#596579">16-bit analogue input conversion</text>
+</g>
+<rect x="80" y="499" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U5" data-box="80,499,660,59">
+<text x="94" y="523" font-size="23" font-weight="700" fill="#241B41">TMP102 · U5</text>
+<text x="94" y="550" font-size="19" font-weight="400" fill="#596579">Board temperature sensor</text>
+</g>
+<rect x="80" y="565" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U4" data-box="80,565,660,59">
+<text x="94" y="589" font-size="23" font-weight="700" fill="#241B41">PCA9671 · U4</text>
+<text x="94" y="616" font-size="19" font-weight="400" fill="#596579">16-bit I²C GPIO expansion</text>
+</g>
+<rect x="80" y="631" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U100" data-box="80,631,660,59">
+<text x="94" y="655" font-size="23" font-weight="700" fill="#241B41">DS3231SN · U100</text>
+<text x="94" y="682" font-size="19" font-weight="400" fill="#596579">Real-time clock / alarm</text>
+</g>
+<text x="84" y="811" font-size="20" font-weight="500" fill="#596579">40 supporting parts / connectors in coverage detail</text>
+<rect x="850" y="210" width="700" height="630" rx="18" fill="#F9FBFE" stroke="#684B91"/>
+<rect x="851" y="211" width="698" height="62" rx="17" fill="#684B91" stroke="none"/>
+<rect x="851" y="245" width="698" height="28" rx="0" fill="#684B91" stroke="none"/>
+<text x="872" y="252" font-size="27" font-weight="700" fill="#fff">Controller and host</text>
+<rect x="870" y="301" width="660" height="90" rx="14" fill="#F3EEFA" stroke="#684B91"/>
+<text x="888" y="336" font-size="27" font-weight="700" fill="#241B41">External host / header</text>
+<text x="888" y="369" font-size="22" font-weight="400" fill="#596579">No processor fitted on this board</text>
+<text x="875" y="451" font-size="24" font-weight="700" fill="#241B41">Board-specific routing</text>
+<text x="875" y="487" font-size="22" font-weight="400" fill="#596579">External Pi-compatible host; no fitted ESP32.</text>
+<text x="875" y="525" font-size="22" font-weight="400" fill="#596579">PCA9671 also controls meter, relays, and LEDs.</text>
+<text x="875" y="563" font-size="22" font-weight="400" fill="#596579">Host / external supply → NCP167 → 3.3 V.</text>
+<text x="875" y="626" font-size="22" font-weight="600" fill="#241B41">Connections are functional groups.</text>
+<text x="875" y="659" font-size="21" font-weight="400" fill="#596579">Use the schematic for pin-level wiring.</text>
+<rect x="1640" y="210" width="700" height="630" rx="18" fill="#F9FBFE" stroke="#2864C4"/>
+<rect x="1641" y="211" width="698" height="62" rx="17" fill="#2864C4" stroke="none"/>
+<rect x="1641" y="245" width="698" height="28" rx="0" fill="#2864C4" stroke="none"/>
+<text x="1662" y="252" font-size="27" font-weight="700" fill="#fff">SPI, radio, and storage</text>
+<rect x="1660" y="301" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U2" data-box="1660,301,660,59">
+<text x="1674" y="325" font-size="23" font-weight="700" fill="#241B41">ATM90E36A-AU · U2</text>
+<text x="1674" y="352" font-size="19" font-weight="400" fill="#596579">Phase + neutral energy measurement</text>
+</g>
+<rect x="1660" y="367" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="X1" data-box="1660,367,660,59">
+<text x="1674" y="391" font-size="23" font-weight="700" fill="#241B41">16.384MHz · X1</text>
+<text x="1674" y="418" font-size="19" font-weight="400" fill="#596579">Clock source · see schematic for fitting</text>
+</g>
+<text x="1664" y="811" font-size="20" font-weight="500" fill="#596579">66 supporting parts / connectors in coverage detail</text>
+<rect x="60" y="890" width="700" height="630" rx="18" fill="#F9FBFE" stroke="#B34568"/>
+<rect x="61" y="891" width="698" height="62" rx="17" fill="#B34568" stroke="none"/>
+<rect x="61" y="925" width="698" height="28" rx="0" fill="#B34568" stroke="none"/>
+<text x="82" y="932" font-size="27" font-weight="700" fill="#fff">GPIO, analogue, and local control</text>
+<rect x="80" y="981" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="RL1, RL2" data-box="80,981,660,59">
+<text x="94" y="1005" font-size="23" font-weight="700" fill="#241B41">G6K-2F-Y 5V · RL1, RL2</text>
+<text x="94" y="1032" font-size="19" font-weight="400" fill="#596579">Relay coil and isolated contact circuit</text>
+</g>
+<rect x="80" y="1047" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="Q1" data-box="80,1047,660,59">
+<text x="94" y="1071" font-size="23" font-weight="700" fill="#241B41">MMUN2211LT1G · Q1</text>
+<text x="94" y="1098" font-size="19" font-weight="400" fill="#596579">Switching / relay / signal driver</text>
+</g>
+<rect x="80" y="1113" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="Q2, Q3" data-box="80,1113,660,59">
+<text x="94" y="1137" font-size="23" font-weight="700" fill="#241B41">BSS138 · Q2, Q3</text>
+<text x="94" y="1164" font-size="19" font-weight="400" fill="#596579">Switching / relay / signal driver</text>
+</g>
+<text x="84" y="1491" font-size="20" font-weight="500" fill="#596579">3 supporting parts / connectors in coverage detail</text>
+<rect x="850" y="890" width="700" height="630" rx="18" fill="#F9FBFE" stroke="#BC7A16"/>
+<rect x="851" y="891" width="698" height="62" rx="17" fill="#BC7A16" stroke="none"/>
+<rect x="851" y="925" width="698" height="28" rx="0" fill="#BC7A16" stroke="none"/>
+<text x="872" y="932" font-size="27" font-weight="700" fill="#fff">Supply and power distribution</text>
+<rect x="870" y="981" width="660" height="59" rx="8" fill="#fff" stroke="#DFE4EE"/>
+<g data-device="U101" data-box="870,981,660,59">
+<text x="884" y="1005" font-size="23" font-weight="700" fill="#241B41">NCP167BMX330 · U101</text>
+<text x="884" y="1032" font-size="19" font-weight="400" fill="#596579">3.3 V low-dropout regulator</text>
+</g>
+<rect x="1640" y="890" width="700" height="630" rx="18" fill="#F9FBFE" stroke="#8651B5"/>
+<rect x="1641" y="891" width="698" height="62" rx="17" fill="#8651B5" stroke="none"/>
+<rect x="1641" y="925" width="698" height="28" rx="0" fill="#8651B5" stroke="none"/>
+<text x="1662" y="932" font-size="27" font-weight="700" fill="#fff">Serial interfaces and programming</text>
+<text x="1666" y="1007" font-size="24" font-weight="600" fill="#596579">No fitted serial-interface IC</text>
+<rect x="60" y="1550" width="2280" height="95" rx="14" fill="#EBEEF6" stroke="none"/>
+<text x="85" y="1585" font-size="24" font-weight="700" fill="#241B41">Supporting circuitry and interconnect</text>
+<text x="85" y="1620" font-size="22" font-weight="400" fill="#596579">206 physical parts accounted for · 83 additional supply, protection, passive, header, and test-point parts are grouped here.</text>
+<text x="65" y="1678" font-size="21" font-weight="400" fill="#596579">Exact references, sheets, and device-to-block mapping accompany this diagram. Not a substitute for the full schematic.</text></g></svg>
