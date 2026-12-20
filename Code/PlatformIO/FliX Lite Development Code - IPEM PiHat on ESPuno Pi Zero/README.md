@@ -1,12 +1,42 @@
-**PlatformIO environment** · `esp32-c6-devkitm-1` (board `esp32-c6-devkitm-1`). Use this project’s `platformio.ini`. Build with `pio run -e esp32-c6-devkitm-1`, then add `-t upload` to upload.
+## Project files
 
+<!-- ditronix-project-tree -->
+```text
+FliX Lite Development Code - IPEM PiHat on ESPuno Pi Zero/
+├── include/
+│   ├── 24C64_EEPROM.h
+│   ├── ADS1115_ADC.h
+│   ├── ATM90E36.h
+│   ├── DS3231_RTC.h
+│   ├── Hardware.h
+│   ├── PCA9671_GPIO.h
+│   ├── Reboot.h
+│   └── TMP102.h
+├── src/
+│   ├── ATM90E36.cpp
+│   ├── Config.h
+│   └── main.cpp
+├── Configuration Header Examples.md
+├── ESPuno Pi Zero - Header.png
+├── ESPuno Pi Zero - Pin Mapping Matrix.png
+├── Firmware Configuration and Flashing.md
+├── IPEM PiHat and IPEM PiHat Lite Mapping.jpg
+├── platformio.ini
+├── README.md
+└── Transformer Info.md
+```
+<!-- /ditronix-project-tree -->
+
+**PlatformIO environment** · `esp32-c6-devkitm-1` (board `esp32-c6-devkitm-1`). Use this project’s `platformio.ini`. Build with `pio run -e esp32-c6-devkitm-1`, then add `-t upload` to upload.
 
 
 ## Reference documents
 
-- [CT clamps](https://ditronix.github.io/projects/ipem-pihat/AC-Current-and-Power---CT-Clamps)
-- [Rogowski coils](https://ditronix.github.io/projects/ipem-pihat/AC-Current-and-Power---Rogowski-Coils)
-- [ATM90E36A firmware example values](https://ditronix.github.io/projects/ipem-pihat/ATM90E36A-firmware-example-values)
+- [Board devices and functions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
+- [CT clamps](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values)
+
 - [ATM90E36A register reference](https://ditronix.github.io/projects/ipem-s3-ai/ATM90E36A-Registers)
 
 Dave Williams, DitroniX 2019-2026 (ditronix.net)
@@ -83,7 +113,6 @@ The *config.h* contains the main user variables, software switches and configura
 
 **Logging**
 A comprehensive serial log output is included in the firmware.  Examples are included in the root of the code folder.
-
 
 
   ### **Configuration**
@@ -174,7 +203,6 @@ Current measurements are taken from sensors called Current Clamps.  These can be
 - When Publishing to Domoticz - Mute Detailed Output to Serial (Loop)
 
   
-
 
 
   
