@@ -24,7 +24,7 @@ Hardware reference files, component documents and design graphics available in t
 - [Atmel-46003-SE-M90E32AS-Datasheet](Atmel-46003-SE-M90E32AS-Datasheet.pdf)
 - [Atmel-46004-SE-M90E36A-Datasheet](Atmel-46004-SE-M90E36A-Datasheet.pdf)
 - [Atmel-46103-SE-M90E32AS-ApplicationNote](Atmel-46103-SE-M90E32AS-ApplicationNote.pdf)
-- [Atmel-46104-SE-M90E36A- ApplicationNote](Atmel-46104-SE-M90E36A-%20ApplicationNote%20.pdf)
+- [Atmel-46104-SE-M90E36A- ApplicationNote](Atmel-46104-SE-M90E36A-%20ApplicationNote.pdf)
 - [DitroniX.net IPEM Raspberry Pi PiHat Power Energy Monitor Board SDK Overview](DitroniX.net%20IPEM%20Raspberry%20Pi%20PiHat%20Power%20Energy%20Monitor%20Board%20SDK%20Overview.pdf)
 - [DitroniX.net STEM Energy Monitors SDK Board Options](DitroniX.net%20STEM%20Energy%20Monitors%20SDK%20Board%20Options.pdf)
 - [DS3231 Datasheet](DS3231%20Datasheet.pdf)

@@ -91,7 +91,7 @@ The firmware currently incorporates the following 'modules'
 	 - Hardware
  - [Devices](https://ditronix.github.io/projects/ipem-pihat/Devices.html)
 	 - ATM90E36 (Energy Monitoring)
-	 - [PCA9671](https://ditronix.github.io/projects/ipem-pihat/GPIO-Configuration-%E2%80%90-IPEM-PiHat.html) (I2C GPIO Expander)
+	 - [PCA9671](https://ditronix.github.io/projects/ipem-pihat/GPIO-Configuration---IPEM-PiHat.html) (I2C GPIO Expander)
 	 - OLED (Driver for SSD1306 I2C Display - Default 0.96")
 	 - TMP102 (I2C Temperature Sensor)
 	 - DS3231 (I2C RTC)
