@@ -1,19 +1,24 @@
 # IPEM PiHat datasheets and design information
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| PiHat — 1.2604.104 | [Colour](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic.pdf) | [BK (black)](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic%20BLK.pdf) |
+| PiHat — 1.2503.103 | [Colour](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2503.103%20Schematic.pdf) | Not Available |
+| PiHat Lite — 1.2503.103 | [Colour](IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2503.103%20Schematic.pdf) | Not Available |
+| PiHat — 1.2501.101 (preproduction) | [Colour](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2501.101%20Schematic.pdf) | Not Available |
+| PiHat Lite — 1.2501.101 (preproduction) | [Colour](IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Schematic.pdf) | Not Available |
+<!-- schematic-pdf-table:end -->
+
 <!-- ditronix-resource-guide -->
 
 Hardware reference files, component documents and design graphics available in this folder.
 
 [IPEM PiHat documentation](https://ditronix.github.io/projects/ipem-pihat/) · [Certification](../Certification/README.md)
-
-## Schematics and system overviews (PDF)
-
-- [IPEM Raspberry Pi PiHat ATM90E36 1.2501.101 Schematic](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2501.101%20Schematic.pdf)
-- [IPEM Raspberry Pi PiHat ATM90E36 1.2503.103 Schematic](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2503.103%20Schematic.pdf)
-- [IPEM Raspberry Pi PiHat ATM90E36 1.2604.104 Schematic BLK](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic%20BLK.pdf)
-- [IPEM Raspberry Pi PiHat ATM90E36 1.2604.104 Schematic](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic.pdf)
-- [IPEM Raspberry Pi PiHat Lite ATM90E36 1.2501.101 Schematic](IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Schematic.pdf)
-- [IPEM Raspberry Pi PiHat Lite ATM90E36 1.2503.103 Schematic](IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2503.103%20Schematic.pdf)
 
 ## Datasheets, manuals and reference PDFs
 
@@ -131,17 +136,12 @@ Hardware reference files, component documents and design graphics available in t
 - [IPEM Raspberry Pi PiHat ATM90E36 1.2501.101 Angled Top 3D](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2501.101%20Angled%20Top%203D.png)
 - [IPEM Raspberry Pi PiHat ATM90E36 1.2501.101 PCB Components Btm](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2501.101%20PCB%20Components%20Btm.png)
 - [IPEM Raspberry Pi PiHat ATM90E36 1.2501.101 PCB Components Top](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2501.101%20PCB%20Components%20Top.png)
-- [IPEM Raspberry Pi PiHat ATM90E36 1.2501.101 Schematic](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2501.101%20Schematic.png)
-- [IPEM Raspberry Pi PiHat ATM90E36 1.2503.103 Schematic](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2503.103%20Schematic.png)
-- [IPEM Raspberry Pi PiHat ATM90E36 1.2604.104 Schematic](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%201.2604.104%20Schematic.png)
 - [IPEM Raspberry Pi PiHat ATM90E36 Energy Monitor 1.2412.101 3D Bottom](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%20Energy%20Monitor%201.2412.101%203D%20Bottom.png)
 - [IPEM Raspberry Pi PiHat ATM90E36 Energy Monitor 1.2412.101](IPEM%20Raspberry%20Pi%20PiHat%20ATM90E36%20Energy%20Monitor%201.2412.101.png)
 - [IPEM Raspberry Pi PiHat Lite ATM90E36 1.2501.101 Angled Btm 3D](IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Angled%20Btm%203D.png)
 - [IPEM Raspberry Pi PiHat Lite ATM90E36 1.2501.101 Angled Top 3D](IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Angled%20Top%203D.png)
 - [IPEM Raspberry Pi PiHat Lite ATM90E36 1.2501.101 PCB Components Btm](IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20PCB%20Components%20Btm.png)
 - [IPEM Raspberry Pi PiHat Lite ATM90E36 1.2501.101 PCB Components Top](IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20PCB%20Components%20Top.png)
-- [IPEM Raspberry Pi PiHat Lite ATM90E36 1.2501.101 Schematic](IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Schematic.png)
-- [IPEM Raspberry Pi PiHat Lite ATM90E36 1.2503.103 Schematic](IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2503.103%20Schematic.png)
 - [Meatrol-MRC-coils-cropped](Meatrol-MRC-coils-cropped.svg)
 - [PA3202NL Transformer Pulse Electronics](PA3202NL%20Transformer%20Pulse%20Electronics.jpg)
 - [PCA9671 Addressing DIL Switch Settings](PCA9671%20Addressing%20DIL%20Switch%20Settings.jpg)
@@ -162,9 +162,6 @@ Hardware reference files, component documents and design graphics available in t
 ------------
 
 This folder contains applicable datasheets and IPEM PiHat and IPEM PiHat Lite design information.
-
-
-
 
 #### **Further Information**
 
