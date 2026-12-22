@@ -8,7 +8,7 @@
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://docs.ditronix.net/projects/ipem-pihat/)
+[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/GitHub%20WiKi.png?raw=true)](https://docs.ditronix.net/projects/ipem-pihat/)
 [![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/discussions)
 [![Compare DitroniX Mains Power IoT Energy Monitor Options](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png)](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 
@@ -18,9 +18,9 @@
 
 The **IPEM PiHat** and **IPEM PiHat Lite,** are Mains AC Power Energy Monitor boards, which are designed to be used alongside Raspberry Pi, and similar single board computers.
 
-![IPEM PiHat](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Overview.png)
+![IPEM PiHat](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20-%20Overview.png)
 
-![IPEM PiHat board](Datasheets%20and%20Information/IPEM%20PiHat.png)
+![IPEM PiHat board](Images/IPEM%20PiHat.png)
 
 ### What is a Power Energy Monitor?
 
@@ -51,13 +51,13 @@ The **IPEM PiHat** also has a new big brother called [IPEM Plus](https://github.
 ## Board Views
 
 
-![IPEM PiHat (April 2026)](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20(April%202026).png)
+![IPEM PiHat (April 2026)](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20(April%202026).png)
 
-![IPEM PiHat ](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Top.jpg)
+![IPEM PiHat ](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20Top.jpg)
 
 IPEM PiHat Lite
 
-![IPEM PiHat Lite](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20Top.jpg)
+![IPEM PiHat Lite](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20Lite%20Top.jpg)
 
 ## ATM90E36 Mains Energy Metering and Monitoring 
 
@@ -135,26 +135,26 @@ The updated IPEM PiHat and IPEM PiHat Lite production design, now allows for eit
 
 IPEM Raspberry Pi PiHat ATM90E36 Energy Monitor 
 
-![IPEM PiHat - Beta Preview](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20Raspberry%20Pi%205%20-IPEM%20Power%20Energy%20Monitor%20-%20Side%20View.jpg)
+![IPEM PiHat - Beta Preview](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/DitroniX.net%20Raspberry%20Pi%205%20-IPEM%20Power%20Energy%20Monitor%20-%20Side%20View.jpg)
 IPEM Raspberry Pi PiHat ATM90E36 Energy Monitor 
 
 The IPEM Raspberry Pi PiHat ATM90E36 IoT Power Energy Monitor SDK contains all of the IPEM (ESP32) functionality and includes the ATM90E36.  It then adds the ADC and DAC functionality of IPEC and IPEX (ESP32) boards.
 
 The ATM90E36 contains all of the ATM90E32 functions plus additional functionality.
 
-![IPEM PiHat - Beta Overview](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20IPEM%20Raspberry%20Pi%20PiHat%20Power%20Energy%20Monitor%20Board%20SDK%20Interfaces.jpg)
+![IPEM PiHat - Beta Overview](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/DitroniX.net%20IPEM%20Raspberry%20Pi%20PiHat%20Power%20Energy%20Monitor%20Board%20SDK%20Interfaces.jpg)
 
 **Overview**
-![IPEM PiHat - Beta Overview](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/DitroniX.net%20IPEM%20Raspberry%20Pi%20PiHat%20Power%20Energy%20Monitor%20Board%20SDK%20Overview.png)
+![IPEM PiHat - Beta Overview](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/DitroniX.net%20IPEM%20Raspberry%20Pi%20PiHat%20Power%20Energy%20Monitor%20Board%20SDK%20Overview.png)
 
 **Example Stack-up**
-![PiHats Stacked](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/Stacking%20Headers%20with%20Standoff%20Fixings.jpg)
+![PiHats Stacked](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/Stacking%20Headers%20with%20Standoff%20Fixings.jpg)
 
 
-[3D Files](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/tree/main/Enclosure%203D)
+[3D Files](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/tree/main/Documents/Mechanical/Enclosure)
 
 Example Stacked Render
-![Example IPEM PiHat Enclosure Render](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Enclosure%203D/IPEM_PiHat_Assembly_Fan_Ope+End_screws_Hexnuts%20v30.png)
+![Example IPEM PiHat Enclosure Render](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Documents/Mechanical/Enclosure/IPEM_PiHat_Assembly_Fan_Ope%2BEnd_screws_Hexnuts%20v30.png)
 
 **Mains Monitoring Options**
 
@@ -302,7 +302,7 @@ In the Box for IPEM PiHat Lite
 
 Example Ship Kit
 
-![IPEM PiHat Lite	](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20Lite%20Ship%20Kit.jpg)
+![IPEM PiHat Lite	](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20Lite%20Ship%20Kit.jpg)
 
 ## Current Clamps
 
@@ -327,7 +327,7 @@ Shop for IPEM PiHat and PiHat Lite boards directly from DitroniX. See the ship k
  - 26-04-01 - IPEM PiHat Updated to include Jumpers for Single Phase. New production run in progress.  Stock due mid April.
  - 25-06-15 - [FLiX PiHat](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware) Development Code Firmware Beta released
  - 25-04-24 - 3D Render and STL files released to build a stackable enclosure. [ThingiVerse](https://www.thingiverse.com/thing:7019134)
- - 25-04-15 - 3D Render and STL files released to build a stackable enclosure.  [3D Files](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/tree/main/Enclosure%203D)
+ - 25-04-15 - 3D Render and STL files released to build a stackable enclosure.  [3D Files](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/tree/main/Documents/Mechanical/Enclosure)
  - 25-04-14 - Kickstarter fulfillment complete. Both version of the boards are now available for purcase on eBay.
  - 25-04-08 - Boards Tested and pleased to share, that they are now being shipped to all Kickstarter backers.  Many thanks to all the support on this project.
  - 25-04-02 - Production boards (Both Variants), in Production QA.  Delivery to me by early next week.  Final Check on Production boards upon arrival and then shipping to KickStarter Backers! Then added to eBay. Excellent.
@@ -358,8 +358,8 @@ As we steam ahead to production, just wanted to share some photos of the final p
 | Project resources | Community and support |
 | --- | --- |
 | [Code examples](Code/) for firmware and sketches | [Discussions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/discussions) for questions and feedback |
-| [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Issues](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/issues) for bug reports and fixes |
-| [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
+| [Datasheets and information](Documents/) for hardware documentation | [Issues](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/issues) for bug reports and fixes |
+| [Certification](Documents/Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
 | [Project wiki](https://docs.ditronix.net/projects/ipem-pihat/) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
@@ -377,3 +377,13 @@ Life is one long exciting learning curve, help others by setting the seed to kno
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
 
 [DitroniX Home Assistant and ESPHome documentation](https://docs.ditronix.net/projects/home-assistant/)
+
+## Repository folders
+
+- [Code](Code/) — firmware and examples.
+- [Documents](Documents/) — schematic PDFs, datasheets, guides, diagrams, certification and enclosure models.
+- [Images](Images/) — product photographs, branding and retained image sources.
+
+The Wiki and documentation website use these main-repository files.
+
+<p align="center">DitroniX Ltd · <a href="https://ditronix.net">ditronix.net</a></p>

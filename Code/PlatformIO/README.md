@@ -31,12 +31,12 @@ Open an example from this folder, read its local README and source configuration
 
 
 ## Test Jig Using ESPuno Pi Zero
-![IPEM PiHat - Test Jig using Espuno Pi Zero.](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Test%20Jig%20using%20Espuno%20Pi%20Zero..jpg)
+![IPEM PiHat - Test Jig using Espuno Pi Zero.](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20-%20Test%20Jig%20using%20Espuno%20Pi%20Zero..jpg)
 
-![IPEM PiHat with ESPUno Pi Zero - Being Tested](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20with%20ESPUno%20Pi%20Zero%20-%20Being%20Tested.jpg)
+![IPEM PiHat with ESPUno Pi Zero - Being Tested](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20with%20ESPUno%20Pi%20Zero%20-%20Being%20Tested.jpg)
 
 ## Remember to Solder the Pi Header!
-![IPEM PiHat - Remember to SOLDER the Pi Header!](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20PiHat%20-%20Remember%20to%20SOLDER%20the%20Pi%20Header!.png)
+![IPEM PiHat - Remember to SOLDER the Pi Header!](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/IPEM%20PiHat%20-%20Remember%20to%20SOLDER%20the%20Pi%20Header!.png)
 
 
 
@@ -56,8 +56,8 @@ This folder will contain expanding example and full test code.
 | Project resources | Community and support |
 | --- | --- |
 | [Code examples](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/tree/main/Code) for firmware and sketches | [Discussions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/discussions) for questions and feedback |
-| [Datasheets and information](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/tree/main/Datasheets%20and%20Information) for hardware documentation | [Issues](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/issues) for bug reports and fixes |
-| [Certification](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/tree/main/Certification) for project and component records | [Contact DitroniX](https://ditronix.net/pages/contact) |
+| [Datasheets and information](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/tree/main/Documents) for hardware documentation | [Issues](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/issues) for bug reports and fixes |
+| [Certification](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/tree/main/Documents/Certification) for project and component records | [Contact DitroniX](https://ditronix.net/pages/contact) |
 | [Project documentation](https://ditronix.github.io/projects/ipem-pihat/) · [Product brochure](https://ditronix.github.io/projects/ipem-pihat/brochure/) | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
