@@ -74,17 +74,17 @@
 <text x="1813.3333333333335" y="343" font-size="18" font-weight="400" fill="#596579" text-anchor="start">Ready / LDAC signals</text>
 </g>
 <polyline data-wire="host--adc" points="1100,580 1100,445 248.33333333333334,445 248.33333333333334,400" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1100,580 1100,445 248.33333333333334,445 248.33333333333334,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
+<polyline points="1100,580 1100,445 248.33333333333334,445 248.33333333333334,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
 <polyline data-wire="host--temperature" points="1100,580 1100,445 589,445 589,400" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1100,580 1100,445 589,445 589,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
+<polyline points="1100,580 1100,445 589,445 589,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
 <polyline data-wire="host--rtc" points="1100,580 1100,445 929.6666666666667,445 929.6666666666667,400" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1100,580 1100,445 929.6666666666667,445 929.6666666666667,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
+<polyline points="1100,580 1100,445 929.6666666666667,445 929.6666666666667,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
 <polyline data-wire="host--eeprom" points="1100,580 1100,445 1270.3333333333333,445 1270.3333333333333,400" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1100,580 1100,445 1270.3333333333333,445 1270.3333333333333,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
+<polyline points="1100,580 1100,445 1270.3333333333333,445 1270.3333333333333,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
 <polyline data-wire="host--pca" points="1100,580 1100,445 1611,445 1611,400" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1100,580 1100,445 1611,445 1611,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
+<polyline points="1100,580 1100,445 1611,445 1611,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
 <polyline data-wire="host--dac" points="1100,580 1100,445 1951.6666666666667,445 1951.6666666666667,400" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1100,580 1100,445 1951.6666666666667,445 1951.6666666666667,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
+<polyline points="1100,580 1100,445 1951.6666666666667,445 1951.6666666666667,400" fill="none" stroke="#087F80" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#i2c-end)" marker-start="url(#i2c-start)"/>
 <rect x="60" y="540" width="730" height="440" rx="18" fill="#F8FAFE" stroke="#D8DFEB" />
 <rect x="80" y="557" width="34" height="34" rx="8" fill="#E9E4F5" stroke="none" />
 <text x="97" y="581" font-size="18" font-weight="700" fill="#241B41" text-anchor="middle">02</text>
@@ -112,11 +112,11 @@
 <text x="445" y="784" font-size="19" font-weight="400" fill="#596579" text-anchor="start">16.384 MHz clock</text>
 </g>
 <polyline data-wire="voltage--meter" points="320,690 365,690 365,715 425,715" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="320,690 365,690 365,715 425,715" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
+<polyline points="320,690 365,690 365,715 425,715" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
 <polyline data-wire="current--meter" points="320,880 365,880 365,825 425,825" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="320,880 365,880 365,825 425,825" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
+<polyline points="320,880 365,880 365,825 425,825" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
 <polyline data-wire="host--meter" points="880,750 725,750" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="880,750 725,750" fill="none" stroke="#2864C4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#spi-end)" marker-start="url(#spi-start)"/>
+<polyline points="880,750 725,750" fill="none" stroke="#2864C4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#spi-end)" marker-start="url(#spi-start)"/>
 <g data-node="meter-control" data-box="90,1060,650,155">
 <rect x="90" y="1060" width="650" height="155" rx="12" fill="#FFFFFF" stroke="#B34568" stroke-width="2" />
 <rect x="91" y="1073" width="5" height="129" rx="2" fill="#B34568" stroke="none" />
@@ -125,12 +125,12 @@
 <text x="110" y="1158" font-size="20" font-weight="400" fill="#596579" text-anchor="start">DIP-switch mapping can route selected host GPIO</text>
 <text x="110" y="1184" font-size="20" font-weight="400" fill="#596579" text-anchor="start">Switch settings and firmware ownership must agree</text>
 </g>
-<polyline data-wire="pca--meter-control" points="1610,400 1610,490 35,490 35,1035 210,1035 210,1060" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1610,400 1610,490 35,490 35,1035 210,1035 210,1060" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" marker-start="url(#gpio-start)"/>
-<polyline data-wire="host--meter-control" points="880,810 840,810 840,1020 410,1020 410,1060" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="880,810 840,810 840,1020 410,1020 410,1060" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
-<polyline data-wire="meter-control--meter" points="415,1060 415,1005 770,1005 770,830 725,830" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="415,1060 415,1005 770,1005 770,830 725,830" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" marker-start="url(#gpio-start)"/>
+<polyline data-wire="pca--meter-control" points="1525,400 1525,465 35,465 35,1035 210,1035 210,1060" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1525,400 1525,465 35,465 35,1035 210,1035 210,1060" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" marker-start="url(#gpio-start)"/>
+<polyline data-wire="host--meter-control" points="880,810 840,810 840,1030 610,1030 610,1060" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="880,810 840,810 840,1030 610,1030 610,1060" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
+<polyline data-wire="meter-control--meter" points="420,1060 420,990 770,990 770,830 725,830" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="420,1060 420,990 770,990 770,830 725,830" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" marker-start="url(#gpio-start)"/>
 <g data-node="dac-outputs" data-box="1490,610,650,150">
 <rect x="1490" y="610" width="650" height="150" rx="12" fill="#FFFFFF" stroke="#B34568" stroke-width="2" />
 <rect x="1491" y="623" width="5" height="124" rx="2" fill="#B34568" stroke="none" />
@@ -139,9 +139,9 @@
 <text x="1510" y="708" font-size="21" font-weight="400" fill="#596579" text-anchor="start">Host sets output codes through I²C</text>
 </g>
 <polyline data-wire="dac--dac-outputs" points="1950,400 1950,495 1815,495 1815,610" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1950,400 1950,495 1815,495 1815,610" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
-<polyline data-wire="host--dac" points="1320,650 1380,650 1380,515 2000,515 2000,400" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1320,650 1380,650 1380,515 2000,515 2000,400" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
+<polyline points="1950,400 1950,495 1815,495 1815,610" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
+<polyline data-wire="host--dac" points="1320,650 1380,650 1380,570 2000,570 2000,400" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1320,650 1380,650 1380,570 2000,570 2000,400" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
 <g data-node="pwm-stage" data-box="1490,835,300,130">
 <rect x="1490" y="835" width="300" height="130" rx="12" fill="#FFFFFF" stroke="#B34568" stroke-width="2" />
 <rect x="1491" y="848" width="5" height="104" rx="2" fill="#B34568" stroke="none" />
@@ -156,12 +156,12 @@
 <text x="1870" y="907" font-size="18" font-weight="400" fill="#596579" text-anchor="start">Selected MPPT / PWM path</text>
 <text x="1870" y="933" font-size="18" font-weight="400" fill="#596579" text-anchor="start">External control terminal</text>
 </g>
-<polyline data-wire="dac--pwm-stage" points="2040,400 2040,530 1420,530 1420,900 1490,900" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="2040,400 2040,530 1420,530 1420,900 1490,900" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
+<polyline data-wire="dac--pwm-stage" points="2040,400 2040,535 1420,535 1420,900 1490,900" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2040,400 2040,535 1420,535 1420,900 1490,900" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
 <polyline data-wire="host--pwm-stage" points="1320,800 1400,800 1400,855 1490,855" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1320,800 1400,800 1400,855 1490,855" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
+<polyline points="1320,800 1400,800 1400,855 1490,855" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
 <polyline data-wire="pwm-stage--mppt-port" points="1790,900 1850,900" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1790,900 1850,900" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
+<polyline points="1790,900 1850,900" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
 <g data-node="relay-drivers" data-box="1490,1060,300,140">
 <rect x="1490" y="1060" width="300" height="140" rx="12" fill="#FFFFFF" stroke="#B34568" stroke-width="2" />
 <rect x="1491" y="1073" width="5" height="114" rx="2" fill="#B34568" stroke="none" />
@@ -177,9 +177,9 @@
 <text x="1870" y="1158" font-size="18" font-weight="400" fill="#596579" text-anchor="start">External relay contacts</text>
 </g>
 <polyline data-wire="pca--relay-drivers" points="1670,400 1670,505 1350,505 1350,1240 1640,1240 1640,1200" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1670,400 1670,505 1350,505 1350,1240 1640,1240 1640,1200" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
+<polyline points="1670,400 1670,505 1350,505 1350,1240 1640,1240 1640,1200" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
 <polyline data-wire="relay-drivers--relays" points="1790,1130 1850,1130" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1790,1130 1850,1130" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#gpio-end)" />
+<polyline points="1790,1130 1850,1130" fill="none" stroke="#B34568" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#gpio-end)" />
 <rect x="60" y="1320" width="2080" height="185" rx="18" fill="#F8FAFE" stroke="#D8DFEB" />
 <rect x="80" y="1337" width="34" height="34" rx="8" fill="#E9E4F5" stroke="none" />
 <text x="97" y="1361" font-size="18" font-weight="700" fill="#241B41" text-anchor="middle">06</text>
@@ -203,9 +203,9 @@
 <text x="1600" y="1467" font-size="20" font-weight="400" fill="#596579" text-anchor="start">Metering / GPIO expansion / I²C peripherals</text>
 </g>
 <polyline data-wire="power-input--ldo" points="710,1440 920,1440" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="710,1440 920,1440" fill="none" stroke="#BC7A16" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#power-end)" />
+<polyline points="710,1440 920,1440" fill="none" stroke="#BC7A16" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#power-end)" />
 <polyline data-wire="ldo--rail3" points="1370,1440 1580,1440" fill="none" stroke="#F4F6FB" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="1370,1440 1580,1440" fill="none" stroke="#BC7A16" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#power-end)" />
+<polyline points="1370,1440 1580,1440" fill="none" stroke="#BC7A16" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#power-end)" />
 <circle cx="589" cy="445" r="5.5" fill="#087F80" stroke="white" stroke-width="1.5"/>
 <circle cx="929.6666666666667" cy="445" r="5.5" fill="#087F80" stroke="white" stroke-width="1.5"/>
 <circle cx="1270.3333333333333" cy="445" r="5.5" fill="#087F80" stroke="white" stroke-width="1.5"/>
