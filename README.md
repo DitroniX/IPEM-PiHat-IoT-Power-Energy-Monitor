@@ -1,10 +1,26 @@
 # IPEM PiHat and IPEM PiHat Lite | ATM90E36 IoT Mains Power Energy Monitors
 
+<!-- ditronix-project-overview -->
+IPEM PiHat and PiHat Lite add mains power and energy monitoring to a Raspberry Pi or another compatible external controller.
+<!-- /ditronix-project-overview -->
+
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/ipem-pihat/) · [Switch settings](https://docs.ditronix.net/projects/ipem-pihat/DIP-Switch-Configuration) · [FAQ](https://docs.ditronix.net/projects/ipem-pihat/FAQ) · [Board devices](https://docs.ditronix.net/projects/ipem-pihat/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/ipem-pihat/Updates) · [Discussions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Host | Uses an external controller rather than an onboard ESP32 application MCU. |
+| Metering | ATM90E36 measurements for voltage, current, power and energy. |
+| Inputs | AC voltage references and CT or Rogowski current sensing. |
+| Variants | PiHat and PiHat Lite have different fitted peripherals; check the matching schematic. |
+| Integration | Host-side examples, pinouts and setup guidance. |
+<!-- /ditronix-project-at-a-glance -->
 
 ## Reference documents
 
