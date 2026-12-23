@@ -1,6 +1,16 @@
 <!-- ditronix-code-index -->
 ## Example index
 
+<!-- ditronix-code-introduction -->
+Use this folder to explore the code and firmware for **IPEM PiHat**. The available folders include `Arduno ESP`, `PlatformIO`, `Raspberry Python`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+<!-- /ditronix-code-introduction -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/ipem-pihat/) · [Switch settings](https://docs.ditronix.net/projects/ipem-pihat/DIP-Switch-Configuration) · [FAQ](https://docs.ditronix.net/projects/ipem-pihat/FAQ) · [Board devices](https://docs.ditronix.net/projects/ipem-pihat/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 ## Reference documents
 
 - [Board devices and functions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)

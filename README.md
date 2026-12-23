@@ -1,5 +1,11 @@
 # IPEM PiHat and IPEM PiHat Lite | ATM90E36 IoT Mains Power Energy Monitors
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/ipem-pihat/) · [Switch settings](https://docs.ditronix.net/projects/ipem-pihat/DIP-Switch-Configuration) · [FAQ](https://docs.ditronix.net/projects/ipem-pihat/FAQ) · [Board devices](https://docs.ditronix.net/projects/ipem-pihat/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 ## Reference documents
 
 - [ATM90E36A register reference](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-Registers)
@@ -8,9 +14,6 @@
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/blob/main/Images/GitHub%20WiKi.png?raw=true)](https://docs.ditronix.net/projects/ipem-pihat/)
-[![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/discussions)
-[![Compare DitroniX Mains Power IoT Energy Monitor Options](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png)](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 
 [**For Latest Project Updates - Click Here**](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/tree/main?tab=readme-ov-file#updates)
 
