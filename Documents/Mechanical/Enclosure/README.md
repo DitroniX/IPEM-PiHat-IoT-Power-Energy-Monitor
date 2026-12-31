@@ -54,8 +54,7 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+<p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX-STEM-Make-Learn-Share.png" alt="Supporting STEM learning — Make. Learn. Share. — Science, Technology, Engineering and Maths — DitroniX.net" width="640"></a></p>
 <!-- ditronix-image-thumbnails -->
 ## Image previews
 
