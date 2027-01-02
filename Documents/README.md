@@ -153,7 +153,7 @@ Hardware reference files, component documents and design graphics available in t
 - [IPEM Raspberry Pi PiHat Lite ATM90E36 1.2501.101 Angled Top 3D](../Images/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20Angled%20Top%203D.png)
 - [IPEM Raspberry Pi PiHat Lite ATM90E36 1.2501.101 PCB Components Btm](../Images/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20PCB%20Components%20Btm.png)
 - [IPEM Raspberry Pi PiHat Lite ATM90E36 1.2501.101 PCB Components Top](../Images/IPEM%20Raspberry%20Pi%20PiHat%20Lite%20ATM90E36%201.2501.101%20PCB%20Components%20Top.png)
-- [Meatrol-MRC-coils-cropped](../Images/Meatrol-MRC-coils-cropped.svg)
+- 
 - [PA3202NL Transformer Pulse Electronics](../Images/PA3202NL%20Transformer%20Pulse%20Electronics.jpg)
 - [PCA9671 Addressing DIL Switch Settings](Jumpers/PCA9671%20Addressing%20DIL%20Switch%20Settings.jpg)
 - [PCA9671 GPIO Expander Defaults](Jumpers/PCA9671%20GPIO%20Expander%20Defaults.jpg)
